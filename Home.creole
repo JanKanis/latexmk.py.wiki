@@ -12,7 +12,7 @@ generate a .dvi or .pdf version of the document.
 == WikiTopics
 
 * [[CommandlineHelp]]
-* [[Texlipse|Using //latexmk.py// as builder for Texlipse]]
+* [[Texlipse|Using-latexmk.py-as-builder-for-Texlipse]]
 
 == Download
 
