@@ -19,7 +19,7 @@ generate a .dvi or .pdf version of the document.
 Current release is //0.2//\\
 You can obtain it here: 
 
-* https://bitbucket.org/ms4py/latexmk.py/get/0.2.tar.gz
+* https://github.com/ms4py/latexmk.py/tarball/0.2
 
 ==  Installation
 
