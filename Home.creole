@@ -2,7 +2,6 @@
 
 Welcome to the //latexmk.py// Wiki.
 
-== WikiTopics
+== Topics
 
-* [[CommandlineHelp]]
 * [[Texlipse|Using-latexmk.py-as-builder-for-Texlipse]]
