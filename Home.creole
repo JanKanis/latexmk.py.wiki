@@ -6,4 +6,4 @@ Welcome to the //latexmk.py// Wiki.
 
 * [[Texlipse|Using-latexmk.py-as-builder-for-Texlipse]]
 
-* AdvantagesOverCTANlatexmk
+* [[AdvantagesOverCTANlatexmk]]
